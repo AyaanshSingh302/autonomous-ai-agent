@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aegis-secops-agent"
+version = "0.2.0"
+description = "Autonomous multi-agent SecOps, VAPT, and GRC compliance automation platform with StateGraph orchestration, Hybrid RAG, MCP server, and FastAPI webhook APIs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Ayaansh Pratap Singh" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+api = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "pydantic>=2.8.0",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+aegis = "aegis_secops.cli:main"
+aegis-mcp = "aegis_secops.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

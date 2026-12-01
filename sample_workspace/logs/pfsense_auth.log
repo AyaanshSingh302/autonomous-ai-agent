@@ -1,0 +1,7 @@
+2026-11-30T02:11:04Z fw-edge-01 filterlog[412]: rule 12/0(match): block in on igb0: 185.220.101.44.54120 > 203.0.113.10.22: Flags [S], seq 1938412, win 64240
+2026-11-30T02:11:09Z fw-edge-01 sshd[8821]: Failed password for invalid user admin from 185.220.101.44 port 54128 ssh2
+2026-11-30T02:11:12Z fw-edge-01 sshd[8824]: Failed password for root from 185.220.101.44 port 54132 ssh2
+2026-11-30T02:11:15Z fw-edge-01 sshd[8829]: Failed password for root from 185.220.101.44 port 54139 ssh2
+2026-11-30T02:14:40Z fw-edge-01 sshd[8902]: Accepted password for svc_backup from 198.51.100.77 port 49812 ssh2
+2026-11-30T02:16:02Z fw-edge-01 filterlog[412]: rule 31/0(match): pass out on igb0: 10.20.4.15.51822 > 198.51.100.77.8443: Flags [P.], length 1420 (outbound transfer from pii-db-01)
+2026-11-30T02:16:45Z fw-edge-01 filterlog[412]: rule 31/0(match): pass out on igb0: 10.20.4.15.51822 > 198.51.100.77.8443: Flags [P.], length 1420 (outbound transfer from pii-db-01)

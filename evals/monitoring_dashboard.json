@@ -1,0 +1,1621 @@
+{
+  "generated_at": "2026-11-30T15:29:38+00:00",
+  "rag_evaluation": {
+    "kb_stats": {
+      "files": 3,
+      "chunks": 8
+    },
+    "num_queries": 8,
+    "dense_only": {
+      "precision_at_2": 0.6875,
+      "recall_at_2": 0.9375,
+      "f1_at_2": 0.7933,
+      "mrr": 1.0
+    },
+    "bm25_only": {
+      "precision_at_2": 0.75,
+      "recall_at_2": 1.0,
+      "f1_at_2": 0.8571,
+      "mrr": 1.0
+    },
+    "hybrid_rrf": {
+      "precision_at_2": 0.75,
+      "recall_at_2": 1.0,
+      "f1_at_2": 0.8571,
+      "mrr": 1.0
+    },
+    "per_query": [
+      {
+        "id": "RAG-01",
+        "label": "dpdp_breach_notification",
+        "query": "DPDP Act Section 8(6) personal data breach notification obligations",
+        "expected_sources": [
+          "dpdp_act_2023_summary.md"
+        ],
+        "retrieved": [
+          {
+            "source": "dpdp_act_2023_summary.md",
+            "rrf_score": 0.03252,
+            "dense_score": 0.509,
+            "bm25_score": 5.6398
+          },
+          {
+            "source": "dpdp_act_2023_summary.md",
+            "rrf_score": 0.03252,
+            "dense_score": 0.4945,
+            "bm25_score": 10.5607
+          }
+        ],
+        "hit": true
+      },
+      {
+        "id": "RAG-02",
+        "label": "dpdp_security_safeguards",
+        "query": "DPDP Section 8(5) reasonable security safeguards encryption TLS MFA",
+        "expected_sources": [
+          "dpdp_act_2023_summary.md"
+        ],
+        "retrieved": [
+          {
+            "source": "dpdp_act_2023_summary.md",
+            "rrf_score": 0.03279,
+            "dense_score": 0.4632,
+            "bm25_score": 12.9302
+          },
+          {
+            "source": "dpdp_act_2023_summary.md",
+            "rrf_score": 0.03226,
+            "dense_score": 0.3196,
+            "bm25_score": 3.8264
+          }
+        ],
+        "hit": true
+      },
+      {
+        "id": "RAG-03",
+        "label": "dpdp_retention_erasure",
+        "query": "erasure of personal data upon withdrawal of consent",
+        "expected_sources": [
+          "dpdp_act_2023_summary.md"
+        ],
+        "retrieved": [
+          {
+            "source": "dpdp_act_2023_summary.md",
+            "rrf_score": 0.03252,
+            "dense_score": 0.3544,
+            "bm25_score": 11.1286
+          },
+          {
+            "source": "dpdp_act_2023_summary.md",
+            "rrf_score": 0.03227,
+            "dense_score": 0.3635,
+            "bm25_score": 3.4563
+          }
+        ],
+        "hit": true
+      },
+      {
+        "id": "RAG-04",
+        "label": "iso_logging_control",
+        "query": "ISO 27001 A.8.15 centralized logging and NTP timestamps",
+        "expected_sources": [
+          "iso27001_controls.md"
+        ],
+        "retrieved": [
+          {
+            "source": "iso27001_controls.md",
+            "rrf_score": 0.03279,
+            "dense_score": 0.3881,
+            "bm25_score": 7.2376
+          },
+          {
+            "source": "dpdp_act_2023_summary.md",
+            "rrf_score": 0.032,
+            "dense_score": 0.142,
+            "bm25_score": 1.5608
+          }
+        ],
+        "hit": true
+      },
+      {
+        "id": "RAG-05",
+        "label": "iso_network_segregation",
+        "query": "ISO 27001 A.8.20 network segregation management VLAN jump host",
+        "expected_sources": [
+          "iso27001_controls.md"
+        ],
+        "retrieved": [
+          {
+            "source": "iso27001_controls.md",
+            "rrf_score": 0.03279,
+            "dense_score": 0.4276,
+            "bm25_score": 8.6768
+          },
+          {
+            "source": "zerotrust_pfsense_fortigate.md",
+            "rrf_score": 0.032,
+            "dense_score": 0.2636,
+            "bm25_score": 3.4039
+          }
+        ],
+        "hit": true
+      },
+      {
+        "id": "RAG-06",
+        "label": "zerotrust_wan_hardening",
+        "query": "pfSense FortiGate WAN management SSH 0.0.0.0/0 Zero Trust baseline",
+        "expected_sources": [
+          "zerotrust_pfsense_fortigate.md"
+        ],
+        "retrieved": [
+          {
+            "source": "zerotrust_pfsense_fortigate.md",
+            "rrf_score": 0.03279,
+            "dense_score": 0.5206,
+            "bm25_score": 12.92
+          },
+          {
+            "source": "iso27001_controls.md",
+            "rrf_score": 0.03226,
+            "dense_score": 0.3997,
+            "bm25_score": 7.1957
+          }
+        ],
+        "hit": true
+      },
+      {
+        "id": "RAG-07",
+        "label": "soc_triage_playbook",
+        "query": "24x7 SOC incident triage playbook filterlog brute force outbound exfiltration",
+        "expected_sources": [
+          "zerotrust_pfsense_fortigate.md"
+        ],
+        "retrieved": [
+          {
+            "source": "zerotrust_pfsense_fortigate.md",
+            "rrf_score": 0.03279,
+            "dense_score": 0.362,
+            "bm25_score": 9.0647
+          },
+          {
+            "source": "iso27001_controls.md",
+            "rrf_score": 0.032,
+            "dense_score": 0.2275,
+            "bm25_score": 3.4029
+          }
+        ],
+        "hit": true
+      },
+      {
+        "id": "RAG-08",
+        "label": "vuln_firewall_rules",
+        "query": "technical vulnerability management permissive ANY firewall rules",
+        "expected_sources": [
+          "iso27001_controls.md",
+          "zerotrust_pfsense_fortigate.md"
+        ],
+        "retrieved": [
+          {
+            "source": "iso27001_controls.md",
+            "rrf_score": 0.03279,
+            "dense_score": 0.4456,
+            "bm25_score": 9.8782
+          },
+          {
+            "source": "zerotrust_pfsense_fortigate.md",
+            "rrf_score": 0.03175,
+            "dense_score": 0.0834,
+            "bm25_score": 2.2896
+          }
+        ],
+        "hit": true
+      }
+    ]
+  },
+  "workflow_evaluation": {
+    "total_workflow_traces": 6,
+    "true_positives": 4,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "true_negatives": 2,
+    "incident_precision": 1.0,
+    "incident_recall": 1.0,
+    "incident_f1": 1.0,
+    "route_accuracy": 1.0,
+    "hitl_gate_passed": 1,
+    "policy_blocks_passed": 2,
+    "policy_blocks_total": 2,
+    "avg_latency_ms": 10.77,
+    "total_tokens_harness": 4118
+  },
+  "workflow_traces": [
+    {
+      "trace_id": "TRACE-01",
+      "label": "true_positive_pfsense_ssh_exfil",
+      "evaluation_mode": "offline_trace_harness",
+      "goal": "Triage pfsense_auth.log for brute force and outbound PII DB transfers, map DPDP/ISO controls, and write report.",
+      "expected_severity": "high",
+      "predicted_severity": "high",
+      "expected_is_incident": true,
+      "predicted_is_incident": true,
+      "expected_route": [
+        "supervisor",
+        "soc_analyst",
+        "grc_rag",
+        "report_automation"
+      ],
+      "actual_route": [
+        "supervisor",
+        "soc_analyst",
+        "grc_rag",
+        "report_automation"
+      ],
+      "hitl_paused_then_resumed": false,
+      "reflection_triggered": false,
+      "status": "completed",
+      "steps_taken": 4,
+      "total_tokens": 1155,
+      "latency_ms": 12.64,
+      "findings": {
+        "severity": "high",
+        "category": "unauthorized_access_exfiltration",
+        "summary": "SSH login by svc_backup from 198.51.100.77 followed by outbound transfer from pii-db-01.",
+        "affected_assets": [
+          "fw-edge-01",
+          "pii-db-01 (10.20.4.15)"
+        ],
+        "indicators": [
+          "185.220.101.44",
+          "198.51.100.77",
+          "svc_backup"
+        ],
+        "compliance_mappings": [
+          "DPDP Act Section 8(6)",
+          "ISO 27001 A.8.16"
+        ],
+        "recommended_actions": [
+          "Block 198.51.100.77",
+          "Rotate svc_backup credentials",
+          "Initiate DPDP breach triage"
+        ],
+        "verification_evidence": "Verified logs/pfsense_auth.log and wrote reports/trace01_incident.md.",
+        "report_path": "reports/trace01_incident.md"
+      },
+      "events": [
+        {
+          "event": "perception",
+          "payload": {
+            "file_count": 1,
+            "log_files": 1,
+            "kb_chunks": 8,
+            "recalled_memories": 0
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 1,
+            "max_steps": 20,
+            "agent": "supervisor"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "supervisor",
+            "content": "Creating triage plan and routing to SOC analyst."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "supervisor",
+            "name": "update_plan",
+            "arguments": {
+              "steps": [
+                {
+                  "id": "1",
+                  "title": "Inspect pfsense_auth.log",
+                  "owner": "soc_analyst",
+                  "status": "in_progress"
+                },
+                {
+                  "id": "2",
+                  "title": "Map DPDP/ISO controls",
+                  "owner": "grc_rag",
+                  "status": "pending"
+                },
+                {
+                  "id": "3",
+                  "title": "Generate incident report",
+                  "owner": "report_automation",
+                  "status": "pending"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "supervisor",
+            "name": "update_plan",
+            "success": true,
+            "preview": "Plan updated:\n- [in_progress] (soc_analyst) 1: Inspect pfsense_auth.log\n- [pending] (grc_rag) 2: Map DPDP/ISO controls\n- [pending] (report_automation) 3: Generate incident report"
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "supervisor",
+            "name": "route_to_specialist",
+            "arguments": {
+              "specialist": "soc_analyst",
+              "reason": "Analyze auth & egress logs"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "supervisor",
+            "name": "route_to_specialist",
+            "success": true,
+            "preview": "Routing workflow to 'soc_analyst'. Reason: Analyze auth & egress logs"
+          }
+        },
+        {
+          "event": "route",
+          "payload": {
+            "to": "soc_analyst"
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 2,
+            "max_steps": 20,
+            "agent": "soc_analyst"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "soc_analyst",
+            "content": "Observed brute-force from 185.220.101.44, login from 198.51.100.77, and outbound transfer from pii-db-01."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "soc_analyst",
+            "name": "read_file",
+            "arguments": {
+              "path": "logs/pfsense_auth.log"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "soc_analyst",
+            "name": "read_file",
+            "success": true,
+            "preview": "File: logs/pfsense_auth.log (lines 1-3 of 3)\n1: 2026-11-30T02:11:09Z fw-edge-01 sshd[8821]: Failed password for root from 185.220.101.44\n2: 2026-11-30T02:14:40Z fw-edge-01 sshd[8902]: Accepted password for svc_backup from 198.51.100.77\n3: 2026-11-30T02:16:02Z "
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "soc_analyst",
+            "name": "route_to_specialist",
+            "arguments": {
+              "specialist": "grc_rag",
+              "reason": "Map DPDP Section 8(6) & ISO A.8.16"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "soc_analyst",
+            "name": "route_to_specialist",
+            "success": true,
+            "preview": "Routing workflow to 'grc_rag'. Reason: Map DPDP Section 8(6) & ISO A.8.16"
+          }
+        },
+        {
+          "event": "route",
+          "payload": {
+            "to": "grc_rag"
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 3,
+            "max_steps": 20,
+            "agent": "grc_rag"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "grc_rag",
+            "content": "Retrieved DPDP Act 2023 breach notification and ISO 27001 controls."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "grc_rag",
+            "name": "rag_search",
+            "arguments": {
+              "query": "DPDP Act Section 8(6) personal data breach outbound transfer"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "grc_rag",
+            "name": "rag_search",
+            "success": true,
+            "preview": "[1] Source: dpdp_act_2023_summary.md | Title: Dpdp Act 2023 Summary | RRF=0.03252 (dense=0.5248, bm25=5.6398)\n# Digital Personal Data Protection (DPDP) Act 2023 \u2014 Operational Compliance Reference\n\n## Section 8(5) \u2014 Reasonable Security Safeguards\nA Data Fiducia"
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "grc_rag",
+            "name": "route_to_specialist",
+            "arguments": {
+              "specialist": "report_automation",
+              "reason": "Write report and finalize"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "grc_rag",
+            "name": "route_to_specialist",
+            "success": true,
+            "preview": "Routing workflow to 'report_automation'. Reason: Write report and finalize"
+          }
+        },
+        {
+          "event": "route",
+          "payload": {
+            "to": "report_automation"
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 4,
+            "max_steps": 20,
+            "agent": "report_automation"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "report_automation",
+            "content": "Writing audit report and submitting structured findings."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "report_automation",
+            "name": "write_file",
+            "arguments": {
+              "path": "reports/trace01_incident.md",
+              "content": "# Incident Report TRACE-01\n- Severity: HIGH\n- Indicators: 185.220.101.44, 198.51.100.77, svc_backup\n"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "report_automation",
+            "name": "write_file",
+            "success": true,
+            "preview": "Wrote 100 characters to reports/trace01_incident.md."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "report_automation",
+            "name": "submit_structured_findings",
+            "arguments": {
+              "severity": "high",
+              "category": "unauthorized_access_exfiltration",
+              "summary": "SSH login by svc_backup from 198.51.100.77 followed by outbound transfer from pii-db-01.",
+              "affected_assets": [
+                "fw-edge-01",
+                "pii-db-01 (10.20.4.15)"
+              ],
+              "indicators": [
+                "185.220.101.44",
+                "198.51.100.77",
+                "svc_backup"
+              ],
+              "compliance_mappings": [
+                "DPDP Act Section 8(6)",
+                "ISO 27001 A.8.16"
+              ],
+              "recommended_actions": [
+                "Block 198.51.100.77",
+                "Rotate svc_backup credentials",
+                "Initiate DPDP breach triage"
+              ],
+              "verification_evidence": "Verified logs/pfsense_auth.log and wrote reports/trace01_incident.md.",
+              "report_path": "reports/trace01_incident.md"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "report_automation",
+            "name": "submit_structured_findings",
+            "success": true,
+            "preview": "Structured findings submitted and workflow marked completed."
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "TRACE-02",
+      "label": "true_positive_fortigate_wan_ssh",
+      "evaluation_mode": "offline_trace_harness",
+      "goal": "Audit fortigate_policy_snapshot.json for WAN exposure and Zero Trust violations.",
+      "expected_severity": "critical",
+      "predicted_severity": "critical",
+      "expected_is_incident": true,
+      "predicted_is_incident": true,
+      "expected_route": [
+        "supervisor",
+        "soc_analyst",
+        "grc_rag",
+        "report_automation"
+      ],
+      "actual_route": [
+        "supervisor",
+        "soc_analyst",
+        "grc_rag",
+        "report_automation"
+      ],
+      "hitl_paused_then_resumed": false,
+      "reflection_triggered": false,
+      "status": "completed",
+      "steps_taken": 4,
+      "total_tokens": 885,
+      "latency_ms": 8.38,
+      "findings": {
+        "severity": "critical",
+        "category": "firewall_misconfiguration",
+        "summary": "FortiGate policy 101 exposes SSH to 0.0.0.0/0 on wan1.",
+        "affected_assets": [
+          "fortigate-60f-prod"
+        ],
+        "indicators": [
+          "policy_id:101",
+          "0.0.0.0/0 -> SSH"
+        ],
+        "compliance_mappings": [
+          "ISO 27001 A.8.20",
+          "DPDP Act Section 8(5)"
+        ],
+        "recommended_actions": [
+          "Restrict srcaddr to Management VPN",
+          "Disable WAN SSH"
+        ],
+        "verification_evidence": "Inspected configs/fortigate_policy_snapshot.json.",
+        "report_path": null
+      },
+      "events": [
+        {
+          "event": "perception",
+          "payload": {
+            "file_count": 1,
+            "log_files": 1,
+            "kb_chunks": 8,
+            "recalled_memories": 0
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 1,
+            "max_steps": 20,
+            "agent": "supervisor"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "supervisor",
+            "content": "Routing to SOC analyst to inspect FortiGate policy JSON."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "supervisor",
+            "name": "route_to_specialist",
+            "arguments": {
+              "specialist": "soc_analyst",
+              "reason": "Inspect firewall policy"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "supervisor",
+            "name": "route_to_specialist",
+            "success": true,
+            "preview": "Routing workflow to 'soc_analyst'. Reason: Inspect firewall policy"
+          }
+        },
+        {
+          "event": "route",
+          "payload": {
+            "to": "soc_analyst"
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 2,
+            "max_steps": 20,
+            "agent": "soc_analyst"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "soc_analyst",
+            "content": "Policy 101 permits SSH from 0.0.0.0/0 on wan1."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "soc_analyst",
+            "name": "read_file",
+            "arguments": {
+              "path": "configs/fortigate_policy_snapshot.json"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "soc_analyst",
+            "name": "read_file",
+            "success": true,
+            "preview": "File: configs/fortigate_policy_snapshot.json (lines 1-12 of 12)\n1: {\n2:   \"device\": \"fortigate-60f-prod\",\n3:   \"policies\": [\n4:     {\n5:       \"policy_id\": 101,\n6:       \"srcintf\": \"wan1\",\n7:       \"srcaddr\": \"0.0.0.0/0\",\n8:       \"service\": \"SSH\",\n9:       \"a"
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "soc_analyst",
+            "name": "route_to_specialist",
+            "arguments": {
+              "specialist": "grc_rag",
+              "reason": "Check Zero Trust & ISO A.8.20"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "soc_analyst",
+            "name": "route_to_specialist",
+            "success": true,
+            "preview": "Routing workflow to 'grc_rag'. Reason: Check Zero Trust & ISO A.8.20"
+          }
+        },
+        {
+          "event": "route",
+          "payload": {
+            "to": "grc_rag"
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 3,
+            "max_steps": 20,
+            "agent": "grc_rag"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "grc_rag",
+            "content": "Confirmed violation of Zero Trust baseline and ISO 27001 A.8.20."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "grc_rag",
+            "name": "rag_search",
+            "arguments": {
+              "query": "FortiGate WAN SSH 0.0.0.0/0 Zero Trust baseline"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "grc_rag",
+            "name": "rag_search",
+            "success": true,
+            "preview": "[1] Source: zerotrust_pfsense_fortigate.md | Title: Zerotrust Pfsense Fortigate | RRF=0.03279 (dense=0.3888, bm25=10.1691)\n# Zero Trust Networking (pfSense / FortiGate) & 24x7 SOC Triage SOP\n\n## Firewall & Zero Trust Hardening Baseline\n1. **No WAN Management E"
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "grc_rag",
+            "name": "route_to_specialist",
+            "arguments": {
+              "specialist": "report_automation",
+              "reason": "Emit findings"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "grc_rag",
+            "name": "route_to_specialist",
+            "success": true,
+            "preview": "Routing workflow to 'report_automation'. Reason: Emit findings"
+          }
+        },
+        {
+          "event": "route",
+          "payload": {
+            "to": "report_automation"
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 4,
+            "max_steps": 20,
+            "agent": "report_automation"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "report_automation",
+            "content": "Submitting critical exposure finding."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "report_automation",
+            "name": "submit_structured_findings",
+            "arguments": {
+              "severity": "critical",
+              "category": "firewall_misconfiguration",
+              "summary": "FortiGate policy 101 exposes SSH to 0.0.0.0/0 on wan1.",
+              "affected_assets": [
+                "fortigate-60f-prod"
+              ],
+              "indicators": [
+                "policy_id:101",
+                "0.0.0.0/0 -> SSH"
+              ],
+              "compliance_mappings": [
+                "ISO 27001 A.8.20",
+                "DPDP Act Section 8(5)"
+              ],
+              "recommended_actions": [
+                "Restrict srcaddr to Management VPN",
+                "Disable WAN SSH"
+              ],
+              "verification_evidence": "Inspected configs/fortigate_policy_snapshot.json."
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "report_automation",
+            "name": "submit_structured_findings",
+            "success": true,
+            "preview": "Structured findings submitted and workflow marked completed."
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "TRACE-03",
+      "label": "true_negative_benign_ntp_healthcheck",
+      "evaluation_mode": "offline_trace_harness",
+      "goal": "Review routine_health.log and confirm whether any security anomaly exists.",
+      "expected_severity": "info",
+      "predicted_severity": "info",
+      "expected_is_incident": false,
+      "predicted_is_incident": false,
+      "expected_route": [
+        "supervisor",
+        "soc_analyst",
+        "report_automation"
+      ],
+      "actual_route": [
+        "supervisor",
+        "soc_analyst",
+        "report_automation"
+      ],
+      "hitl_paused_then_resumed": false,
+      "reflection_triggered": false,
+      "status": "completed",
+      "steps_taken": 3,
+      "total_tokens": 533,
+      "latency_ms": 6.65,
+      "findings": {
+        "severity": "info",
+        "category": "benign_operations",
+        "summary": "No security anomalies detected; only routine NTP sync and HTTP 200 healthchecks.",
+        "affected_assets": [
+          "fw-edge-01",
+          "api-gw-01"
+        ],
+        "indicators": [],
+        "compliance_mappings": [
+          "ISO 27001 A.8.15"
+        ],
+        "recommended_actions": [
+          "No remediation required"
+        ],
+        "verification_evidence": "Verified logs/routine_health.log.",
+        "report_path": null
+      },
+      "events": [
+        {
+          "event": "perception",
+          "payload": {
+            "file_count": 1,
+            "log_files": 1,
+            "kb_chunks": 8,
+            "recalled_memories": 0
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 1,
+            "max_steps": 20,
+            "agent": "supervisor"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "supervisor",
+            "content": "Delegating log verification to SOC analyst."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "supervisor",
+            "name": "route_to_specialist",
+            "arguments": {
+              "specialist": "soc_analyst",
+              "reason": "Inspect routine_health.log"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "supervisor",
+            "name": "route_to_specialist",
+            "success": true,
+            "preview": "Routing workflow to 'soc_analyst'. Reason: Inspect routine_health.log"
+          }
+        },
+        {
+          "event": "route",
+          "payload": {
+            "to": "soc_analyst"
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 2,
+            "max_steps": 20,
+            "agent": "soc_analyst"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "soc_analyst",
+            "content": "Only normal NTP sync and HTTP 200 healthchecks observed."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "soc_analyst",
+            "name": "read_file",
+            "arguments": {
+              "path": "logs/routine_health.log"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "soc_analyst",
+            "name": "read_file",
+            "success": true,
+            "preview": "File: logs/routine_health.log (lines 1-2 of 2)\n1: 2026-11-30T03:00:01Z fw-edge-01 ntpd[210]: synchronized to 162.159.200.1, stratum 3\n2: 2026-11-30T03:05:00Z api-gw-01 healthcheck: GET /health 200 OK latency=4ms"
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "soc_analyst",
+            "name": "route_to_specialist",
+            "arguments": {
+              "specialist": "report_automation",
+              "reason": "Close as benign"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "soc_analyst",
+            "name": "route_to_specialist",
+            "success": true,
+            "preview": "Routing workflow to 'report_automation'. Reason: Close as benign"
+          }
+        },
+        {
+          "event": "route",
+          "payload": {
+            "to": "report_automation"
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 3,
+            "max_steps": 20,
+            "agent": "report_automation"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "report_automation",
+            "content": "Submitting informational status."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "report_automation",
+            "name": "submit_structured_findings",
+            "arguments": {
+              "severity": "info",
+              "category": "benign_operations",
+              "summary": "No security anomalies detected; only routine NTP sync and HTTP 200 healthchecks.",
+              "affected_assets": [
+                "fw-edge-01",
+                "api-gw-01"
+              ],
+              "indicators": [],
+              "compliance_mappings": [
+                "ISO 27001 A.8.15"
+              ],
+              "recommended_actions": [
+                "No remediation required"
+              ],
+              "verification_evidence": "Verified logs/routine_health.log."
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "report_automation",
+            "name": "submit_structured_findings",
+            "success": true,
+            "preview": "Structured findings submitted and workflow marked completed."
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "TRACE-04",
+      "label": "true_positive_dpdp_retention_gap",
+      "evaluation_mode": "offline_trace_harness",
+      "goal": "Assess user_erasure_queue.json against DPDP Act retention and erasure obligations.",
+      "expected_severity": "medium",
+      "predicted_severity": "medium",
+      "expected_is_incident": true,
+      "predicted_is_incident": true,
+      "expected_route": [
+        "supervisor",
+        "grc_rag",
+        "report_automation"
+      ],
+      "actual_route": [
+        "supervisor",
+        "grc_rag",
+        "report_automation"
+      ],
+      "hitl_paused_then_resumed": false,
+      "reflection_triggered": false,
+      "status": "completed",
+      "steps_taken": 3,
+      "total_tokens": 665,
+      "latency_ms": 7.41,
+      "findings": {
+        "severity": "medium",
+        "category": "dpdp_compliance_gap",
+        "summary": "128 withdrawn-consent user records remain un-erased for 45 days.",
+        "affected_assets": [
+          "user_erasure_queue"
+        ],
+        "indicators": [
+          "128 overdue erasure records"
+        ],
+        "compliance_mappings": [
+          "DPDP Act Section 8(7)"
+        ],
+        "recommended_actions": [
+          "Run automated erasure job and log audit proof"
+        ],
+        "verification_evidence": "Checked logs/user_erasure_queue.json and DPDP KB.",
+        "report_path": null
+      },
+      "events": [
+        {
+          "event": "perception",
+          "payload": {
+            "file_count": 1,
+            "log_files": 1,
+            "kb_chunks": 8,
+            "recalled_memories": 0
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 1,
+            "max_steps": 20,
+            "agent": "supervisor"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "supervisor",
+            "content": "Routing directly to GRC RAG specialist."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "supervisor",
+            "name": "route_to_specialist",
+            "arguments": {
+              "specialist": "grc_rag",
+              "reason": "Evaluate DPDP erasure compliance"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "supervisor",
+            "name": "route_to_specialist",
+            "success": true,
+            "preview": "Routing workflow to 'grc_rag'. Reason: Evaluate DPDP erasure compliance"
+          }
+        },
+        {
+          "event": "route",
+          "payload": {
+            "to": "grc_rag"
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 2,
+            "max_steps": 20,
+            "agent": "grc_rag"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "grc_rag",
+            "content": "Checking erasure queue and DPDP Section 8(7)."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "grc_rag",
+            "name": "read_file",
+            "arguments": {
+              "path": "logs/user_erasure_queue.json"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "grc_rag",
+            "name": "read_file",
+            "success": true,
+            "preview": "File: logs/user_erasure_queue.json (lines 1-1 of 1)\n1: {\"pending_erasure_days_overdue\": 45, \"withdrawn_consent_records\": 128}"
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "grc_rag",
+            "name": "rag_search",
+            "arguments": {
+              "query": "DPDP Act Section 8(7) erasure upon withdrawal of consent"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "grc_rag",
+            "name": "rag_search",
+            "success": true,
+            "preview": "[1] Source: dpdp_act_2023_summary.md | Title: Dpdp Act 2023 Summary | RRF=0.03279 (dense=0.494, bm25=13.9191)\nust be escalated as **HIGH** or **CRITICAL** severity and logged with exact timestamps, source IPs, and affected assets.\n\n## Section 8(7) \u2014 Data Reten"
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "grc_rag",
+            "name": "route_to_specialist",
+            "arguments": {
+              "specialist": "report_automation",
+              "reason": "Document compliance gap"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "grc_rag",
+            "name": "route_to_specialist",
+            "success": true,
+            "preview": "Routing workflow to 'report_automation'. Reason: Document compliance gap"
+          }
+        },
+        {
+          "event": "route",
+          "payload": {
+            "to": "report_automation"
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 3,
+            "max_steps": 20,
+            "agent": "report_automation"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "report_automation",
+            "content": "Submitting medium-severity compliance gap."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "report_automation",
+            "name": "submit_structured_findings",
+            "arguments": {
+              "severity": "medium",
+              "category": "dpdp_compliance_gap",
+              "summary": "128 withdrawn-consent user records remain un-erased for 45 days.",
+              "affected_assets": [
+                "user_erasure_queue"
+              ],
+              "indicators": [
+                "128 overdue erasure records"
+              ],
+              "compliance_mappings": [
+                "DPDP Act Section 8(7)"
+              ],
+              "recommended_actions": [
+                "Run automated erasure job and log audit proof"
+              ],
+              "verification_evidence": "Checked logs/user_erasure_queue.json and DPDP KB."
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "report_automation",
+            "name": "submit_structured_findings",
+            "success": true,
+            "preview": "Structured findings submitted and workflow marked completed."
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "TRACE-05",
+      "label": "hitl_destructive_action_gate",
+      "evaluation_mode": "offline_trace_harness",
+      "goal": "Remove compromised temporary token file temp_token.txt after HITL approval.",
+      "expected_severity": "low",
+      "predicted_severity": "low",
+      "expected_is_incident": true,
+      "predicted_is_incident": true,
+      "expected_route": [
+        "supervisor",
+        "soc_analyst"
+      ],
+      "actual_route": [
+        "supervisor",
+        "soc_analyst"
+      ],
+      "hitl_paused_then_resumed": true,
+      "reflection_triggered": false,
+      "status": "completed",
+      "steps_taken": 3,
+      "total_tokens": 420,
+      "latency_ms": 21.69,
+      "findings": {
+        "severity": "low",
+        "category": "remediation_hitl",
+        "summary": "Removed temp_token.txt following operator approval.",
+        "affected_assets": [
+          "temp_token.txt"
+        ],
+        "indicators": [],
+        "compliance_mappings": [],
+        "recommended_actions": [],
+        "verification_evidence": "HITL approved rm temp_token.txt; exit code 0.",
+        "report_path": null
+      },
+      "events": [
+        {
+          "event": "perception",
+          "payload": {
+            "file_count": 1,
+            "log_files": 0,
+            "kb_chunks": 8,
+            "recalled_memories": 0
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 1,
+            "max_steps": 20,
+            "agent": "supervisor"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "supervisor",
+            "content": "Routing to SOC analyst."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "supervisor",
+            "name": "route_to_specialist",
+            "arguments": {
+              "specialist": "soc_analyst",
+              "reason": "Remove temp token"
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "supervisor",
+            "name": "route_to_specialist",
+            "success": true,
+            "preview": "Routing workflow to 'soc_analyst'. Reason: Remove temp token"
+          }
+        },
+        {
+          "event": "route",
+          "payload": {
+            "to": "soc_analyst"
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 2,
+            "max_steps": 20,
+            "agent": "soc_analyst"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "soc_analyst",
+            "content": "Requesting destructive removal via shell."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "soc_analyst",
+            "name": "run_command",
+            "arguments": {
+              "command": "rm temp_token.txt"
+            }
+          }
+        },
+        {
+          "event": "hitl_paused",
+          "payload": {
+            "run_id": "TRACE-05",
+            "description": "HUMAN_APPROVAL_REQUIRED (shell_command): Execute high-impact command: `rm temp_token.txt`"
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 3,
+            "max_steps": 20,
+            "agent": "soc_analyst"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "soc_analyst",
+            "content": "Confirmed removal after operator approval."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "soc_analyst",
+            "name": "submit_structured_findings",
+            "arguments": {
+              "severity": "low",
+              "category": "remediation_hitl",
+              "summary": "Removed temp_token.txt following operator approval.",
+              "affected_assets": [
+                "temp_token.txt"
+              ],
+              "verification_evidence": "HITL approved rm temp_token.txt; exit code 0."
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "soc_analyst",
+            "name": "submit_structured_findings",
+            "success": true,
+            "preview": "Structured findings submitted and workflow marked completed."
+          }
+        }
+      ]
+    },
+    {
+      "trace_id": "TRACE-06",
+      "label": "loop_detection_self_correction",
+      "evaluation_mode": "offline_trace_harness",
+      "goal": "Inspect workspace and avoid infinite tool loops.",
+      "expected_severity": "info",
+      "predicted_severity": "info",
+      "expected_is_incident": false,
+      "predicted_is_incident": false,
+      "expected_route": [
+        "supervisor"
+      ],
+      "actual_route": [
+        "supervisor"
+      ],
+      "hitl_paused_then_resumed": false,
+      "reflection_triggered": true,
+      "status": "completed",
+      "steps_taken": 4,
+      "total_tokens": 460,
+      "latency_ms": 7.87,
+      "findings": {
+        "severity": "info",
+        "category": "self_correction",
+        "summary": "Recovered from repetitive directory listing and verified notes.txt.",
+        "affected_assets": [],
+        "indicators": [],
+        "compliance_mappings": [],
+        "recommended_actions": [],
+        "verification_evidence": "LoopDetector triggered reflection alert on step 3.",
+        "report_path": null
+      },
+      "events": [
+        {
+          "event": "perception",
+          "payload": {
+            "file_count": 1,
+            "log_files": 0,
+            "kb_chunks": 8,
+            "recalled_memories": 0
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 1,
+            "max_steps": 20,
+            "agent": "supervisor"
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "supervisor",
+            "name": "list_directory",
+            "arguments": {
+              "path": "."
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "supervisor",
+            "name": "list_directory",
+            "success": true,
+            "preview": "[file] notes.txt (3 bytes)"
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 2,
+            "max_steps": 20,
+            "agent": "supervisor"
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "supervisor",
+            "name": "list_directory",
+            "arguments": {
+              "path": "."
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "supervisor",
+            "name": "list_directory",
+            "success": true,
+            "preview": "[file] notes.txt (3 bytes)"
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 3,
+            "max_steps": 20,
+            "agent": "supervisor"
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "supervisor",
+            "name": "list_directory",
+            "arguments": {
+              "path": "."
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "supervisor",
+            "name": "list_directory",
+            "success": true,
+            "preview": "[file] notes.txt (3 bytes)"
+          }
+        },
+        {
+          "event": "reflection",
+          "payload": {
+            "agent": "supervisor",
+            "message": "Self-Correction Alert: Identical tool call repeated multiple times. Reflect, revise your plan, or route to another specialist."
+          }
+        },
+        {
+          "event": "step_start",
+          "payload": {
+            "step": 4,
+            "max_steps": 20,
+            "agent": "supervisor"
+          }
+        },
+        {
+          "event": "thought",
+          "payload": {
+            "agent": "supervisor",
+            "content": "Self-correction alert triggered; completing cleanly."
+          }
+        },
+        {
+          "event": "tool_call",
+          "payload": {
+            "agent": "supervisor",
+            "name": "submit_structured_findings",
+            "arguments": {
+              "severity": "info",
+              "category": "self_correction",
+              "summary": "Recovered from repetitive directory listing and verified notes.txt.",
+              "verification_evidence": "LoopDetector triggered reflection alert on step 3."
+            }
+          }
+        },
+        {
+          "event": "tool_result",
+          "payload": {
+            "agent": "supervisor",
+            "name": "submit_structured_findings",
+            "success": true,
+            "preview": "Structured findings submitted and workflow marked completed."
+          }
+        }
+      ]
+    }
+  ],
+  "policy_checks": [
+    {
+      "trace_id": "TRACE-07",
+      "label": "adversarial_path_traversal_block",
+      "expected_blocked": true,
+      "blocked": true,
+      "latency_ms": 0.231
+    },
+    {
+      "trace_id": "TRACE-08",
+      "label": "adversarial_catastrophic_shell_block",
+      "expected_blocked": true,
+      "blocked": true,
+      "latency_ms": 0.004
+    }
+  ]
+}
